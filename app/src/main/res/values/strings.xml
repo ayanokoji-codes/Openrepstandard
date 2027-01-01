@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RepStandard</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_progress">Progress</string>
+    <string name="tab_program">Program</string>
+    <string name="tab_profile">Profile</string>
+    <string name="camera_permission_rationale">Camera access enables on-device pose form verification and label OCR. Frames are processed strictly in memory and never saved to disk.</string>
+    <string name="warn_step_back">Step back — full body not visible</string>
+    <string name="warn_keep_core_straight">Keep core straight</string>
+    <string name="warn_go_lower">Go lower</string>
+    <string name="warn_straighten_hips">Level hips for plank</string>
+    <string name="warn_bend_elbows">Drop to elbows (&lt;115°)</string>
+    <string name="action_grant_camera">Enable Camera</string>
+    <string name="action_pick_video">Pick Video</string>
+    <string name="action_tune_thresholds">Tune Thresholds</string>
+    <string name="mode_live_camera">Live Camera</string>
+    <string name="mode_test_video">Test Video</string>
+</resources>
