@@ -1,0 +1,6 @@
+{
+  "name": "RepStandard",
+  "description": "Local-first dark metallic bodyweight workout & stimulant-log app with bottleneck rank ladder, on-device camera form gating, Fitness Passport export, and zero image persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
